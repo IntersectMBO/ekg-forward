@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6 - Dec 2026
+
+* Updated to `ouroboros-network-3.0`.
+
 ## 1.5 - Nov 2026
 
 * Updated to `ouroboros-network-2.1`
